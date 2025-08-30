@@ -1,38 +1,67 @@
-.App {
-  text-align: center;
+*{
+    margin: 0;
+    padding: 0;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+    background-color: rgb(55, 55, 98);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: auto; */
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.form-container{
+    background-color: white;
+    width: 30%;
+    height: 66%;
+    max-height:75% ;
+    border-radius: 10px;
+}
+.toggle-btn{
+    width: 90%;
+    margin: auto;
   }
+  button{
+  border: 0.5px solid rgba(215, 215, 215, 0.681);
+    margin-top: 20px;
+    padding: 20px;
+    width: 50%;
+    border-radius: 10px;
+    font-size: 1em;
+}
+.active{
+    background-color: blue;
+    color: white;
+}
+.form{
+  width: 90%;
+  /* background-color: aqua; */
+  margin: auto;
+}
+h2{
+  margin-top: 20px;
+}
+input{
+  width: 93%;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(230, 228, 225, 0.882);
+}
+p{
+  float: right;
+  margin: 20px 10px;
+  
+}
+a{
+  float: right;
+  margin-left: 10px;
+}
+.submit{
+ margin-top: 20px  0px 20px 0px;
+ width: 100%;
+ background-color: blue;
+ color: white;
+ font-size: 1em;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
